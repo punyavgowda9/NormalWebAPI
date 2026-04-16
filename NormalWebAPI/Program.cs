@@ -9,7 +9,7 @@ builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 builder.Services.AddDbContext<BykeStoresContext>(options =>
-options.UseSqlServer(builder.Configuration.GetConnectionString("AppInDockerBykeCon"))); 
+options.UseSqlServer(builder.Configuration.GetConnectionString("BykeCon"))); 
 builder.Services.AddTransient<IBrandService, BrandService>();
 builder.Services.AddSwaggerGen();
 
